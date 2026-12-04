@@ -71,70 +71,70 @@ The global indirect tax management software market is estimated at **$13 billion
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo (Fiscal Positions & Tax Engine)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Fiscal Positions & Tax Engine)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP featuring configurable tax rules, fiscal position mapping (domestic/B2B/export), compound taxes, and localized VAT/GST charts of accounts.
 
-- **[ERPNext (Frappe Tax Rules & Templates)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Tax Rules & Templates)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP supporting granular item tax templates, multi-tier tax rules, GST/VAT compliance, and automated regional tax determination.
 
-- **[Medusa](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   Open-source modular commerce engine providing region-based tax providers, product tax-rate overrides, and extensible tax calculation strategies.
 
-- **[Saleor](https://github.com/saleor/saleor)** [![GitHub stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
+- **[Saleor](https://github.com/saleor/saleor)** [![GitHub_Stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
   Composable open-source headless commerce platform featuring flexible tax classes, country/channel tax rate overrides, and pluggable tax app webhooks.
 
-- **[Spree Commerce](https://github.com/spree/spree)** [![GitHub stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
+- **[Spree Commerce](https://github.com/spree/spree)** [![GitHub_Stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
   Open-source headless e-commerce platform featuring zone-based tax categories, included-in-price VAT support, and extensible tax calculators.
 
-- **[Magento / Adobe Commerce Open Source](https://github.com/magento/magento2)** [![GitHub stars](https://img.shields.io/github/stars/magento/magento2?style=social&color=white)](https://github.com/magento/magento2/stargazers)  
+- **[Magento / Adobe Commerce Open Source](https://github.com/magento/magento2)** [![GitHub_Stars](https://img.shields.io/github/stars/magento/magento2?style=social&color=white)](https://github.com/magento/magento2/stargazers)  
   Enterprise open-source commerce platform featuring rule-based tax matrices combining customer tax classes, product tax classes, and geographic zones.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and usage-based billing API supporting organization- and customer-level tax rate configuration, tax codes, and itemized invoices.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Self-hosted open-source invoicing and billing platform with multi-tier tax rates, inclusive/exclusive tax settings, and per-item tax rules.
 
-- **[WooCommerce (Core Tax Engine)](https://github.com/woocommerce/woocommerce)** [![GitHub stars](https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white)](https://github.com/woocommerce/woocommerce/stargazers)  
+- **[WooCommerce (Core Tax Engine)](https://github.com/woocommerce/woocommerce)** [![GitHub_Stars](https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white)](https://github.com/woocommerce/woocommerce/stargazers)  
   Leading open-source e-commerce platform with built-in standard, reduced, and zero tax classes, CSV tax rate table imports, and compound/shipping tax rules.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software built on Laravel supporting custom fixed/percentage tax rates, compound taxes, and inclusive/exclusive pricing.
 
-- **[PrestaShop](https://github.com/PrestaShop/PrestaShop)** [![GitHub stars](https://img.shields.io/github/stars/PrestaShop/PrestaShop?style=social&color=white)](https://github.com/PrestaShop/PrestaShop/stargazers)  
+- **[PrestaShop](https://github.com/PrestaShop/PrestaShop)** [![GitHub_Stars](https://img.shields.io/github/stars/PrestaShop/PrestaShop?style=social&color=white)](https://github.com/PrestaShop/PrestaShop/stargazers)  
   Open-source e-commerce solution offering country/state tax rules, eco-tax support, B2B VAT number handling, and localized tax packs.
 
-- **[Sylius](https://github.com/Sylius/Sylius)** [![GitHub stars](https://img.shields.io/github/stars/Sylius/Sylius?style=social&color=white)](https://github.com/Sylius/Sylius/stargazers)  
+- **[Sylius](https://github.com/Sylius/Sylius)** [![GitHub_Stars](https://img.shields.io/github/stars/Sylius/Sylius?style=social&color=white)](https://github.com/Sylius/Sylius/stargazers)  
   Modern open-source PHP/Symfony e-commerce framework with a clean, extensible tax category, tax zone, and tax rate calculation engine.
 
-- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Clean, self-hosted invoicing app supporting simple and compound tax rate configurations per item or invoice.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   All-in-one open-source ERP featuring pre-configured multi-country VAT/sales tax dictionaries, reverse-charge rules, and automated tax journals.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments platform offering a plugin architecture for custom tax engines, Avalara/TaxJar connectors, and invoice tax items.
 
-- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
   Desktop double-entry accounting with configurable sales tax/VAT tables mapped directly to liability accounts.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Modern open-source double-entry accounting platform with configurable multi-jurisdiction tax rates, line-item tax rules, and tax liability reporting.
 
-- **[InvoicePlane](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
+- **[InvoicePlane](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub_Stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
   Self-hosted open-source invoicing application enabling customizable tax rate tables, item-level taxes, and tax summary reporting for SMBs.
 
-- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   PostgreSQL-backed open-source ERP supporting time-bound tax rate histories and multi-jurisdiction sales/purchase taxes.
 
-- **[Sales Tax Rates Datasets (`node-sales-tax`)](https://github.com/valeriansaliou/node-sales-tax)** [![GitHub stars](https://img.shields.io/github/stars/valeriansaliou/node-sales-tax?style=social&color=white)](https://github.com/valeriansaliou/node-sales-tax/stargazers)  
+- **[Sales Tax Rates Datasets (`node-sales-tax`)](https://github.com/valeriansaliou/node-sales-tax)** [![GitHub_Stars](https://img.shields.io/github/stars/valeriansaliou/node-sales-tax?style=social&color=white)](https://github.com/valeriansaliou/node-sales-tax/stargazers)  
   Open-source Node.js library and curated JSON dataset providing global sales tax, VAT, and GST rates with B2B reverse-charge validation.
 
-- **[Invopop (GOBL - Go Business Language)](https://github.com/invopop/gobl)** [![GitHub stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
+- **[Invopop (GOBL - Go Business Language)](https://github.com/invopop/gobl)** [![GitHub_Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
   Open-source structured document and tax schema standardizing global e-invoicing and VAT/GST rules.
 
-- **[EU VAT Validation (`jsvat`)](https://github.com/se-panfilov/jsvat)** [![GitHub stars](https://img.shields.io/github/stars/se-panfilov/jsvat?style=social&color=white)](https://github.com/se-panfilov/jsvat/stargazers)  
+- **[EU VAT Validation (`jsvat`)](https://github.com/se-panfilov/jsvat)** [![GitHub_Stars](https://img.shields.io/github/stars/se-panfilov/jsvat?style=social&color=white)](https://github.com/se-panfilov/jsvat/stargazers)  
   Open-source utility library for offline checksum validation of European Union and UK VAT identification numbers.
 
 > 💡 **Frameworks for building custom systems**: Combine **Odoo** or **ERPNext** (fiscal position & multi-tier tax engine), **Invopop GOBL** (standardized tax & e-invoicing schema), **node-sales-tax + jsvat** (global rate lookups & VAT ID validation), and **Lago** or **Kill Bill** (tax-aware subscription & usage invoicing) for a complete open-source Tax Rate Configuration stack.
